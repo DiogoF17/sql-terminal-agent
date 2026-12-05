@@ -1,0 +1,25 @@
+{
+  "name": "sql-terminal-agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "faker": "node src/faker.js",
+    "seeder": "node src/seeder.js",
+    "agent": "node --env-file=.env.local src/agent.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@faker-js/faker": "^10.6.0"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.115",
+    "@ai-sdk/google": "^4.0.133",
+    "@ai-sdk/openai": "^4.0.130",
+    "ai": "^7.1.1",
+    "zod": "^4.6.7"
+  }
+}
